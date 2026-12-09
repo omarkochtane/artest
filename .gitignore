@@ -1,0 +1,47 @@
+# --- Unity ---
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+[Rr]ecordings/
+.vs/
+.gradle/
+.utmp/
+.plastic/
+ExportedObj/
+Assets/_Recovery/
+*.csproj
+*.sln
+*.slnx
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.unitypackage
+*.apk
+*.aab
+sysinfo.txt
+*BurstDebugInformation_DoNotShip*/
+*BackUpThisFolder_ButDontShipItWithYourGame/
+
+# --- Blender (sauvegardes auto) ---
+*.blend1
+*.blend2
+
+# --- Divers ---
+.claude/
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+~$*
+.idea/
+.vscode/
